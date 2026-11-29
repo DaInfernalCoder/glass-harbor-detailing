@@ -12,3 +12,4 @@ node_modules
 /GMB-HANDOFF.md
 /scripts/preflight_site.py
 .github
+markdown.mjs
